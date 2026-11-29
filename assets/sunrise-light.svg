@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" role="img" aria-labelledby="t d">
+<title id="t">Prabhash Rai — rising sun</title><desc id="d">Warm sun emerging over layered, dimensional mountains in a quiet dusk palette.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f6d8b6"/><stop offset=".58" stop-color="#dca17f"/><stop offset="1" stop-color="#e8b58b"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff2c8"/><stop offset=".55" stop-color="#f2b876"/><stop offset="1" stop-color="#df805d"/></linearGradient>
+ <linearGradient id="m1" x2="1" y2="1"><stop stop-color="#b88c75"/><stop offset="1" stop-color="#866c69"/></linearGradient>
+ <linearGradient id="m2" x2="1" y2="1"><stop stop-color="#8d9a7c"/><stop offset="1" stop-color="#63796b"/></linearGradient>
+ <linearGradient id="m3" x2="1" y2="1"><stop stop-color="#506f64"/><stop offset="1" stop-color="#29464a"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#ffd49a" stop-opacity=".56"/><stop offset="1" stop-color="#f7a878" stop-opacity="0"/></radialGradient>
+ <pattern id="stars" width="93" height="61" patternUnits="userSpaceOnUse"><circle cx="8" cy="11" r="1" fill="#fff1d8" opacity=".25"/><circle cx="54" cy="38" r=".8" fill="#fff1d8" opacity=".18"/><circle cx="80" cy="6" r=".7" fill="#fff1d8" opacity=".2"/></pattern>
+</defs>
+<rect width="860" height="330" rx="8" fill="url(#sky)"/>
+<rect width="860" height="230" fill="url(#stars)"/>
+<circle cx="650" cy="132" r="140" fill="url(#glow)"/>
+<circle cx="650" cy="132" r="74" fill="url(#sun)"/>
+<g opacity=".26" stroke="#fff1cf"><path d="M544 133H756"/><path d="M558 151H742"/><path d="M581 168H719"/></g>
+<path d="M0 242 120 166 224 211 343 118 453 202 560 151 652 202 760 143 860 208V330H0Z" fill="url(#m1)"/>
+<path d="m343 118 35 54-35-17-34 18Z" fill="#e2d1c0" opacity=".48"/>
+<path d="M0 263 128 208 251 256 377 182 493 246 622 181 727 240 860 189V330H0Z" fill="url(#m2)"/>
+<path d="M0 291 147 239 262 286 395 228 523 285 648 228 773 283 860 253V330H0Z" fill="url(#m3)"/>
+<path d="M0 309 151 269 269 305 399 265 526 308 653 265 780 308 860 284V330H0Z" fill="#56646a" opacity=".85"/>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="58" y="66" font-size="12" letter-spacing="3.5" fill="#6f5142">SOFTWARE ENGINEER  /  SYSTEMS BUILDER</text>
+ <text x="54" y="137" font-size="53" font-weight="700" fill="#2c3037">Prabhash Rai</text>
+ <text x="58" y="174" font-size="18" fill="#453d40">Building reliable systems with a product mindset.</text>
+ <path d="M58 207H267" stroke="#c87952" stroke-width="2"/>
+ <text x="58" y="235" font-size="11" letter-spacing="1.6" fill="#604b48">UBER  ·  EX-BINANCE  ·  TUJYOTT SYSTEMS</text>
+</g>
+</svg>

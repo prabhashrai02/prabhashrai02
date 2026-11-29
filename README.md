@@ -3,7 +3,7 @@
 <img src="assets/hero.svg" alt="Prabhash Rai — Software Engineer and Product Builder" width="100%"/>
 
 <a href="https://github.com/tujyott-systems">
-  <img src="https://github.com/tujyott-systems.png" alt="Tujyott Systems logo" width="76" height="76"/>
+  <img src="https://tujyott.systems/brand/tujyott-systems-logo.svg" alt="Tujyott Systems logo" width="76" height="76"/>
 </a>
 
 **Building [Tujyott Systems](https://github.com/tujyott-systems)**
@@ -29,7 +29,7 @@ I'm a software engineer who enjoys building reliable, high-performance products 
 
 <div align="center">
   <a href="https://github.com/tujyott-systems">
-    <img src="https://github.com/tujyott-systems.png" alt="Official Tujyott Systems logo" width="112"/>
+    <img src="https://tujyott.systems/brand/tujyott-systems-logo.svg" alt="Official Tujyott Systems logo" width="112"/>
   </a>
   <br/>
   <a href="https://github.com/tujyott-systems"><strong>github.com/tujyott-systems</strong></a>

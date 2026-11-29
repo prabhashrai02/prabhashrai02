@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 160" width="420" role="img" aria-label="Espresso: documents moving through a rendering engine">
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#17222b"/><stop offset="1" stop-color="#304955"/></linearGradient><linearGradient id="p" x2="1" y2="1"><stop stop-color="#ffe8c1"/><stop offset="1" stop-color="#d69a67"/></linearGradient></defs>
+<rect width="420" height="160" rx="8" fill="url(#b)"/>
+<circle cx="328" cy="76" r="64" fill="#e5a66f" opacity=".14"/>
+<path d="M42 43h71l16 16v63H42Z" fill="#f6ead9" opacity=".95"/><path d="M113 43v18h16" fill="none" stroke="#b88e6c" stroke-width="3"/><path d="M57 75h54M57 87h44M57 99h49" stroke="#8b847d" stroke-width="3" stroke-linecap="round"/>
+<path d="M146 82H202" stroke="#e9b681" stroke-width="3" stroke-linecap="round"/><path d="m195 75 9 7-9 7" fill="none" stroke="#e9b681" stroke-width="3"/>
+<g transform="translate(221 38)"><path d="M0 18 53 0 106 18 53 37Z" fill="#e7b37e"/><path d="M0 18v54l53 20V37Z" fill="#9a604d"/><path d="M53 37v55l53-20V18Z" fill="#594a50"/><path d="m25 25 28-10 28 10-28 11Z" fill="#ffe8c1" opacity=".85"/><path d="M25 25v31l28 11V36Z" fill="#c57f60"/><path d="M53 36v31l28-11V25Z" fill="#7b5a55"/></g>
+<path d="M344 82h35m-8-8 8 8-8 8" fill="none" stroke="#efc28e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="42" y="23" font-family="monospace" font-size="10" letter-spacing="2" fill="#f4c99c">RENDER  /  SIGN  /  SCALE</text>
+</svg>

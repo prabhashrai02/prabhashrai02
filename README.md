@@ -25,16 +25,16 @@
   <img src="assets/workbench-light.svg" alt="Selected work: Espresso PDF rendering and digital signing; Trading Terminal UI market and order-book workflows" width="100%">
 </picture>
 
-| Project | Focus | |
-| :-- | :-- | :-- |
-| **[Espresso](https://github.com/Zomato/espresso)** | PDF generation, rendering and digital signing | [Repository ↗](https://github.com/Zomato/espresso) |
-| **[Trading Terminal UI](https://github.com/prabhashrai02/trading-terminal-ui)** | React + TypeScript prediction-market interface, order book and trading workflows | [Repository ↗](https://github.com/prabhashrai02/trading-terminal-ui) |
+| Project | Focus |
+| :-- | :-- |
+| **[Espresso](https://github.com/Zomato/espresso)** | PDF generation, rendering and digital signing |
+| **[Trading Terminal UI](https://github.com/prabhashrai02/trading-terminal-ui)** | React + TypeScript prediction-market interface, order book and trading workflows |
 
 ## 02 / Building in public
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/world-dark.svg">
-  <img src="assets/world-light.svg" alt="The Tujyott Systems world" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tujyott-platform-dark.svg">
+  <img src="assets/tujyott-platform-light.svg" alt="Tujyott Systems platform concept: shared foundation powering analytics, document intelligence, AI workflows and platform services" width="100%">
 </picture>
 
 ### [Tujyott Systems](https://tujyott.systems)
@@ -42,12 +42,6 @@
 I'm building a product company around a simple idea: **strong reusable foundations, adapted to each customer's business through configuration and business logic.**
 
 The goal is to make production-grade software easier to adopt — without rebuilding the same platform for every customer.
-
-Current product areas:
-- Analytics and data platforms
-- Document intelligence
-- AI-powered workflows
-- Shared infrastructure and developer capabilities
 
 ## 03 / The journey
 

@@ -53,7 +53,7 @@ That belief is what I want Tujyott Systems to represent.
 | :-- | :-- |
 | **Product before complexity** | Make hard workflows feel simple |
 | **Systems over shortcuts** | Clear boundaries, reliable services, observable behaviour |
-| **Build once, adapt well** | Reusable platforms with customer-specific business logic |
+| **Foundations over repetition** | Solve recurring problems thoughtfully instead of repeatedly |
 | **Performance is a feature** | Design for real workloads, not just happy-path demos |
 
 ---

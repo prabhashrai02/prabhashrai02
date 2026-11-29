@@ -2,6 +2,12 @@
 
 <img src="assets/hero.svg" alt="Prabhash Rai — Software Engineer and Product Builder" width="100%"/>
 
+<a href="https://github.com/tujyott-systems">
+  <img src="https://github.com/tujyott-systems.png" alt="Tujyott Systems logo" width="76" height="76"/>
+</a>
+
+**Building [Tujyott Systems](https://github.com/tujyott-systems)**
+
 [![GitHub](https://img.shields.io/badge/GitHub-prabhashrai02-111827?style=for-the-badge&logo=github)](https://github.com/prabhashrai02)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/prabhashrai02)
 [![Email](https://img.shields.io/badge/Email-Get_in_touch-0b6e4f?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prabhashsahaj@gmail.com)
@@ -12,35 +18,28 @@
 
 ## About
 
-I'm a software engineer and product builder interested in the systems behind reliable, high-performance products. I enjoy working across frontend, backend, infrastructure and the engineering details that shape real user experiences.
+I'm a software engineer who enjoys building reliable, high-performance products and the systems behind them. I work across frontend, backend and infrastructure, with a focus on thoughtful engineering, performance and end-to-end ownership.
 
-- **Current company:** Uber
-- **Previously:** Binance, Zomato and Groww
-- **Building:** [Tujyott Systems](https://github.com/tujyott-systems) — reusable, production-oriented software and AI-native products
-- **Interests:** Performance engineering, distributed systems, developer infrastructure, fintech and applied AI
+- **Currently:** Software Engineer at Uber
+- **Previously:** Binance (SDE II), Zomato and Groww
+- **Founder / Builder:** [Tujyott Systems](https://github.com/tujyott-systems)
+- **Interests:** Distributed systems, performance engineering, fintech, developer infrastructure and applied AI
 
-## Currently building
+## Building Tujyott Systems
 
 <div align="center">
-  <img src="assets/tujyott-systems.svg" alt="Tujyott Systems — AI-native products and reusable software platforms" width="100%"/>
+  <a href="https://github.com/tujyott-systems">
+    <img src="https://github.com/tujyott-systems.png" alt="Official Tujyott Systems logo" width="112"/>
+  </a>
+  <br/>
+  <a href="https://github.com/tujyott-systems"><strong>github.com/tujyott-systems</strong></a>
+  <br/>
+  <sub>Building a technology company focused on creating useful, reliable software.</sub>
 </div>
-
-At **Tujyott Systems**, I'm building technology that can be adapted across businesses instead of solving the same engineering problem repeatedly.
-
-Areas of work include:
-
-| Area | Direction |
-|---|---|
-| Document Intelligence | Extract, understand and operationalize business documents |
-| Analytics platforms | Reusable data and business intelligence foundations |
-| AI-enabled workflows | Practical automation built around business processes |
-| Engineering foundations | Secure, scalable and deployable platform components |
-
-Explore the organization: **[github.com/tujyott-systems](https://github.com/tujyott-systems)**
 
 ## Experience
 
-| Company | Role / context |
+| Company | Context |
 |---|---|
 | **Uber** | Current |
 | **Binance** | Previously — SDE II |
@@ -53,7 +52,7 @@ Explore the organization: **[github.com/tujyott-systems](https://github.com/tujy
 
 A high-performance PDF generation and digital-signing system built for production workloads.
 
-- The existing project write-up reports PDF rendering/signing under 200ms.
+- The project write-up reports PDF rendering/signing under 200ms.
 - It describes throughput tested up to 120K requests per minute.
 - It reports 1.6 million PDFs signed in 19 minutes.
 - My previous profile write-up records a reduction to approximately 150ms and around 90% lower infrastructure cost during the system redesign.
@@ -83,15 +82,19 @@ A unified order-book view combining prediction-market liquidity from Polymarket 
 
 </div>
 
-## GitHub activity
+## GitHub contributions
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=prabhashrai02&bg_color=0d1117&color=c9d1d9&line=34d399&point=6ee7b7&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%"/>
+
+<img src="https://raw.githubusercontent.com/prabhashrai02/prabhashrai02/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution graph snake animation" width="100%"/>
+
+</div>
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=prabhashrai02&show_icons=true&hide_border=true&bg_color=0D1117&title_color=6EE7B7&icon_color=34D399&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prabhashrai02&layout=compact&hide_border=true&bg_color=0D1117&title_color=6EE7B7&text_color=C9D1D9" alt="Most used languages"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=prabhashrai02&hide_border=true&background=0D1117&ring=34D399&fire=6EE7B7&currStreakLabel=6EE7B7&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
 </div>
 
 ## How I work

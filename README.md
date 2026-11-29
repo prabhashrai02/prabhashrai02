@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/world-dark.svg">
-  <img src="assets/world-light.svg" alt="Pixel-art world at golden hour: a cabin by a lake, distant mountains and a quiet sky — Prabhash Rai's builder world" width="100%">
+  <img src="assets/world-light.svg" alt="Illustrated mountain lake at golden hour with the words Building with intent" width="100%">
 </picture>
 
 <p align="center">
@@ -15,20 +15,18 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/identity-dark.svg">
-  <img src="assets/identity-light.svg" alt="Terminal identity card for Prabhash Rai: Software Engineer at Uber, founder building Tujyott Systems, previously at Binance, Zomato and Groww" width="100%">
+  <img src="assets/identity-light.svg" alt="Prabhash Rai — software engineer, founder and curious builder" width="100%">
 </picture>
 
-## 01 / The workbench
+## 01 / Selected work
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/workbench-dark.svg">
-  <img src="assets/workbench-light.svg" alt="Selected work: Espresso PDF rendering and digital signing; Trading Terminal UI market and order-book workflows" width="100%">
+  <img src="assets/workbench-light.svg" alt="Selected work: Espresso and Trading Terminal UI" width="100%">
 </picture>
 
-| Project | Focus |
-| :-- | :-- |
-| **[Espresso](https://github.com/Zomato/espresso)** | PDF generation, rendering and digital signing |
-| **[Trading Terminal UI](https://github.com/prabhashrai02/trading-terminal-ui)** | React + TypeScript prediction-market interface, order book and trading workflows |
+- [Espresso](https://github.com/Zomato/espresso)
+- [Trading Terminal UI](https://github.com/prabhashrai02/trading-terminal-ui)
 
 ## 02 / A point of view
 
@@ -47,14 +45,12 @@ That belief is what I want Tujyott Systems to represent.
   <img src="assets/journey-light.svg" alt="Career journey through Groww, Zomato, Binance and Uber" width="100%">
 </picture>
 
-## 04 / Engineering principles
+## 04 / What guides me
 
-| Principle | What it means in practice |
-| :-- | :-- |
-| **Product before complexity** | Make hard workflows feel simple |
-| **Systems over shortcuts** | Clear boundaries, reliable services, observable behaviour |
-| **Foundations over repetition** | Solve recurring problems thoughtfully instead of repeatedly |
-| **Performance is a feature** | Design for real workloads, not just happy-path demos |
+- **Product before complexity** — make hard workflows feel simple.
+- **Systems over shortcuts** — value clarity, reliability and observability.
+- **Foundations over repetition** — solve recurring problems thoughtfully.
+- **Performance is a feature** — build for real workloads, not just happy paths.
 
 ---
 

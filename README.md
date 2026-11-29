@@ -30,18 +30,15 @@
 | **[Espresso](https://github.com/Zomato/espresso)** | PDF generation, rendering and digital signing |
 | **[Trading Terminal UI](https://github.com/prabhashrai02/trading-terminal-ui)** | React + TypeScript prediction-market interface, order book and trading workflows |
 
-## 02 / Building in public
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tujyott-platform-dark.svg">
-  <img src="assets/tujyott-platform-light.svg" alt="Tujyott Systems platform concept: shared foundation powering analytics, document intelligence, AI workflows and platform services" width="100%">
-</picture>
+## 02 / A point of view
 
 ### [Tujyott Systems](https://tujyott.systems)
 
-I'm building a product company around a simple idea: **strong reusable foundations, adapted to each customer's business through configuration and business logic.**
+I believe technology should make meaningful things easier — not bury people under more complexity.
 
-The goal is to make production-grade software easier to adopt — without rebuilding the same platform for every customer.
+The best systems are built with care: **simple on the surface, thoughtful underneath, and dependable when it matters.** Good engineering is not about adding more. It is about understanding what matters, making deliberate choices, and creating foundations that can stand the test of time.
+
+That belief is what I want Tujyott Systems to represent.
 
 ## 03 / The journey
 
